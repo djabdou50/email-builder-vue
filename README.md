@@ -97,7 +97,7 @@ Each instance gets a unique `id` so the underlying script never collides.
 
 ```bash
 # 1. Clone
-git clone https://github.com/your-org/email-builder-vue.git
+git clone https://github.com/djabdou50/email-builder-vue.git
 cd email-builder-vue
 
 # 2. Install deps
@@ -131,4 +131,4 @@ MIT © 2025 Abdeltif bouziane
 ---
 
 Found a bug or need React support?  
-Open an [issue](https://github.com/your-org/email-builder-vue/issues) or PR!
+Open an [issue](https://github.com/djabdou50/email-builder-vue.git) or PR!
