@@ -1,0 +1,25 @@
+{
+  "name": "email-builder-vue",
+  "version": "1.0.1",
+  "description": "Vue 3 wrapper for EmailBuilder.js",
+  "type": "module",
+  "main": "./dist/email-builder-vue.umd.js",
+  "module": "./dist/email-builder-vue.es.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vue-tsc --noEmit && vite build"
+  },
+  "peerDependencies": {
+    "vue": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@vitejs/plugin-vue": "^5",
+    "typescript": "^5",
+    "vite": "^5",
+    "vite-plugin-dts": "^3",
+    "vue-tsc": "^2"
+  }
+}
