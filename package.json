@@ -1,6 +1,6 @@
 {
   "name": "email-builder-vue",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "Vue 3 wrapper for EmailBuilder.js",
   "type": "module",
   "main": "./dist/email-builder-vue.umd.js",
