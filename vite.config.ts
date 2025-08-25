@@ -8,13 +8,19 @@ export default defineConfig({
         lib: {
             entry: 'src/index.ts',
             name: 'EmailBuilderVue',
-            fileName: format => `email-builder-vue.${format}.js`
+            // 👇 remove the hash
+            fileName: (format) => `email-builder-vue.${format}.js`
         },
         rollupOptions: {
             external: ['vue'],
-            output: { globals: { vue: 'Vue' } }
+            output: {
+                globals: { vue: 'Vue' },
+                // 👇 disable chunk/asset hashes
+                entryFileNames: `email-builder-vue.[format].js`,
+                chunkFileNames: `[name].js`,
+                assetFileNames: `[name][extname]`
+            }
         },
-        // copy static assets
         copyPublicDir: false
     },
     publicDir: 'src/assets'
