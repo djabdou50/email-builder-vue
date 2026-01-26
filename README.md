@@ -132,3 +132,33 @@ MIT © 2025 Abdeltif bouziane
 
 Found a bug or need React support?  
 Open an [issue](https://github.com/djabdou50/email-builder-vue.git) or PR!
+
+---
+
+## 📦 Build & Publish Instructions
+
+To build and publish a new version of this package, follow these steps:
+
+1. **Update the core script**  
+   Copy the compiled `email-builder.min.js` file from the main `emailbuilder` repository:  
+   - Source: `emailbuilder/build/packages/editor-sample/dist/assets/email-builder.min.js`  
+   - Destination: `email-builder-vue/src/assets/email-builder.min.js`
+
+2. **Build the package**  
+   Run the build script to generate the distribution files:
+   ```bash
+   npm run build
+   ```
+
+3. **Test locally (Optional)**  
+   To test the package locally before publishing, create a tarball:
+   ```bash
+   npm pack
+   ```
+   This will generate a `.tgz` file that you can install in other projects for testing.
+
+4. **Publish to npm**  
+   If everything works as expected, publish the new version to npm:
+   ```bash
+   npm publish
+   ```
